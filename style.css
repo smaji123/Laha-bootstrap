@@ -1,0 +1,441 @@
+*{
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+}
+
+:root{
+     --navy:#021C49;
+     --white:#fff;
+     --skyblue:#30A8DE;
+     --deepblue:#124EB7;
+     --yellow:#FFC107;
+}
+
+.container{
+       max-width: 1490px;
+       width:100%;
+       margin: 0 auto;
+       padding: 0 15px;
+}
+
+header{
+      background: var(--navy);
+      position: absolute;
+      width: 100%;
+      z-index: 100;
+}
+
+.logo a{
+       display: block;
+       max-width: 163px;
+}
+
+.navbar-nav li{
+       padding: 16px;
+}
+
+.navbar-nav a{
+       color: var(--white);
+}
+
+.cmn-btn{
+      display: inline-block;
+      background: var(--skyblue);
+      padding: 12px 30px;
+      border-radius: 40px;
+      text-decoration: none;
+      color: var(--white);
+      border: 1px solid var(--skyblue);
+      transition: 0.2s ease-in;
+}
+
+.cmn-btn:hover{
+          background: transparent;
+          border: 1px solid var(--white);
+          color: var(--white);
+}
+
+.navbar-toggler{
+          border: none;
+          box-shadow: none;
+}
+.navbar-toggler i{
+          color: var(--white);
+          border: none;
+       
+}
+
+nav span{
+        color: var(--white);
+}
+
+/* banner */
+
+.banner{
+       
+        background: url('image/banner\ \(2\).png')no-repeat;
+        background-position: center;
+        background-size: cover;
+        max-width: 100%;
+        min-height: 942px;
+        display: flex;
+        align-items: center;
+        top: -90px;
+}
+
+.bannerbtn{
+        display: flex;
+        margin-top: 28px;
+}
+
+.bannerbtn .cmn-btn:hover{
+           background: transparent;
+           border: 1px solid var(--navy);
+           color: var(--navy);
+}
+
+.book{
+        margin-left: 11px;
+}
+
+.bannercontent h4{
+         font-size: 24px;
+         letter-spacing: 20px;
+}
+
+.bannercontent h1{
+           font-size: 80px;
+           letter-spacing: 12px;
+           font-weight: 500;
+}
+
+.bannercontent h3{
+          font-size: 43px;
+          font-weight: 400;
+          margin-top: 15px;
+}
+
+.dropdown-menu{
+         background: var(--navy);
+}
+
+/* about */
+
+.about{
+       background: url('image/about.png')no-repeat;
+       background-position: center;
+       background-size: cover;
+       max-width: 100%;
+       min-height:942px ;
+       
+}
+
+.blogcard2{
+         background: var(--navy);
+         padding: 20px;
+         border-radius: 15px;
+}
+
+.blogcard2 p{
+         color: var(--white);
+}
+
+.blogcard2 h4{
+         font-size: 37px;
+         font-weight: 400;
+         color: var(--white);
+}
+
+.blogcard2 span{
+         font-size: 26px;
+         font-weight: 400;
+}
+
+.accurate h3{
+         font-size: 26px;
+         margin-bottom: 40px;
+         font-weight: 400;
+}
+
+/* review */
+
+.review{
+        padding: 70px 0;
+}
+
+.reviewcontent{
+         text-align: center;
+}
+
+.reviewcontent h4{
+          font-size: 37px;
+          color: var(--navy);
+}
+
+.reviewcontent span{
+         font-size: 26px;
+}
+
+.stars{
+        display: flex;
+        margin-bottom: 9px;
+}
+
+.stars i{
+         color: var(--yellow);
+}
+
+/* .jd{
+        display: flex;
+        justify-content: space-between;
+} */
+
+.womenimg{
+        position: relative;
+        top:12px;
+}
+
+.womenimg img{
+         position: absolute;
+}
+
+.jd h4{
+        margin-left:50px;
+}
+
+.reviewcard{
+        padding: 24px 17px;
+        box-shadow: 5px 5px 5px 7px rgb(128, 128, 128);
+        border-radius: 20px;
+}
+
+.reviewbtn{
+        display: flex;
+        justify-content: center;
+        margin-top: 32px;
+}
+
+.reviewbtn .cmn-btn:hover{
+         background: transparent;
+         border: 1px solid var(--navy);
+         color: var(--navy);
+}
+
+.view{
+       margin-left: 20px;
+}
+
+/* service */
+
+.service{
+         padding: 70px;
+          background: var(--navy);
+}
+
+.servicecard1 h3{
+          color: var(--white);
+          font-size: 26px;
+          font-weight: 400;
+}
+
+.servicecard1{
+          background: var(--deepblue);
+          padding: 20px 12px;
+          margin-bottom: 12px;
+          border-radius: 21px;
+}
+
+.servicecard2 h2{
+           font-size: 37px;
+           font-weight: 400;
+           color: var(--white);
+}
+
+.servicecard2 p{
+          color: var(--white);
+}
+
+.servicecard2 span{
+           font-size: 26px;
+}
+
+.servicecard1 p{
+          color: var(--white);
+}
+
+.servicebtn a{
+          color: var(--white);
+}
+
+.booknowbtn .cmn-btn{
+         background: transparent;
+         border: 1px solid var(--white);
+}
+
+.booknowbtn .cmn-btn:hover{
+           background: var(--skyblue);
+           color: var(--navy);
+}
+
+/* book */
+
+.books{
+         padding: 70px 0;
+}
+
+.bookimg{
+        background: url('image/bookimg.png')no-repeat;
+        background-position: center;
+        background-size: cover;
+        max-width: 100%;
+        min-height: 358px; 
+}
+
+.bookbtns{
+          margin-top: 19px;
+}
+
+.bookbtns .cmn-btn{
+           border: 1px solid var(--white);
+}
+
+.bookcontent h2{
+          color:var(--white) ;
+          font-size: 37px;
+}
+a{
+        text-decoration: none;
+}
+
+li{
+        list-style: none;
+}
+
+/* footer */
+
+footer{
+         background: var(--navy);
+         padding: 20px;
+}
+
+.contact h3{
+          color: var(--white);
+          font-size: 26px;
+          font-weight: 400;
+          /* text-align: center; */
+          margin-left: 20px;
+}
+
+.links a{
+          color: var(--white);
+          text-align: center;
+}
+
+.links a:hover{
+          background: var(--deepblue);
+          border-radius: 5px;
+}
+
+.footerlogo, .contact{
+          text-align: center;
+ }
+
+ .footerlogo img{ 
+          max-width: 100%;
+ }
+
+ .sociallinks{
+         margin: 0 -9px;
+ }
+
+ .sociallinks li{
+          padding: 0 9px;
+ }
+
+ .sociallinks i{
+          color: var(--white);
+ }
+
+ hr{
+        color: var(--deepblue);
+ }
+
+ .copy{
+         color: var(--white);
+ }
+
+ .copy a{
+         color: var(--white);
+ }
+
+
+/* 991 */
+
+@media(max-width:991px){
+
+  .hamburger{
+        display: block;
+        color: var(--white);       
+ }
+
+ .blogcard2, .accurate, .bannercontent{
+         text-align: center;
+ }
+
+ .bannerbtn{
+         display: flex;
+         justify-content: center;
+ }
+
+ .servicecard1, .servicecard2{
+          text-align: center;
+ }
+
+ .bookcontent{
+          text-align: center;
+ }
+
+
+}
+
+/* 480px */
+
+@media(max-width:480px){
+         .bannercontent h1{
+                font-size: 52px;
+         }
+
+         .bannerbtn .cmn-btn{
+                  padding: 11px;
+         }
+
+         .reviewbtn{
+                flex-direction: column;
+                text-align: center;
+         }
+
+         .view{
+               margin-top: 7px;
+               margin-right: 20px;
+         }
+
+         .bookcontent h2{
+                  font-size: 26px;
+         }
+}
+
+/* 375 */
+@media(max-width:375px){
+           .bannercontent h1{
+                  font-size: 48px;
+           }
+
+           .servicecard1 h3{
+                  font-size: 20px;
+           }
+
+           .servicecard2 h2{
+                  font-size: 30px;
+           }
+}
